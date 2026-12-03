@@ -1,0 +1,24 @@
+# Waveforms
+*.vcd
+*.fst
+*.wlf
+
+# Icarus output
+a.out
+*.vvp
+
+# Commercial simulator output
+csrc/
+simv*
+*.daidir/
+work/
+transcript
+*.log
+*.key
+ucli.key
+xcelium.d/
+INCA_libs/
+
+# Editor / OS
+.vscode/
+Thumbs.db

@@ -1,0 +1,6 @@
+module sync_r2w(
+    logic input rptr, wclk, wrst_n; 
+    logic output wq2_rptr; 
+);
+
+endmodule 
