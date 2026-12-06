@@ -1,6 +1,12 @@
-module sync_r2w(
-    logic input rptr, wclk, wrst_n; 
-    logic output wq2_rptr; 
+module sync_r2w #(
+    parameter int FIFO_ADDRESS_SIZE = 4
+)(
+    input logic [FIFO_ADDRESS_SIZE:0]rptr, 
+    input logic wclk, wrst_n,
+    output logic [FIFO_ADDRESS_SIZE:0]wq2_rptr
 );
 
+always_ff @(posedge clk or negedge wrst_n) begin
+    
+end
 endmodule 
