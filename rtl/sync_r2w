@@ -6,7 +6,17 @@ module sync_r2w #(
     output logic [FIFO_ADDRESS_SIZE:0]wq2_rptr
 );
 
-always_ff @(posedge clk or negedge wrst_n) begin
-    
+logic [FIFO_ADDRESS_SIZE:0]wq1_rptr; 
+
+always_ff @(posedge wclk or negedge wrst_n) begin
+    if (!wrst_n)begin
+        wq1_rptr <= 0; 
+        wq2_rptr <= 0;
+    end
+    else begin
+        wq1_rptr <= rptr; 
+        wq2_rptr <= wq1_rptr;
+    end
+
 end
 endmodule 
