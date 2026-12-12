@@ -1,0 +1,13 @@
+module rptr_empty #(
+    parameter int FIFO_ADDRESS_SIZE =  4
+)(
+    input logic rinc, 
+    input logic rclk, 
+    input logic rrst_n,
+    input logic [FIFO_ADDRESS_SIZE:0]rq2_wptr,
+    output logic [FIFO_ADDRESS_SIZE-1:0]raddr, 
+    output logic [FIFO_ADDRESS_SIZE:0]rptr,
+    output logic rempty
+);
+
+endmodule
