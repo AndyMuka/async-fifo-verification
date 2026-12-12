@@ -13,6 +13,15 @@ module fifomem #(
 );
     
     localparam MEMORY_DEPTH =  2 ** FIFO_ADDRESS_SIZE;
+    logic [DATA_SIZE-1:0]memory[MEMORY_DEPTH];
 
+    always_ff @(posedge wclk)begin 
+        if (wclken && !wfull)begin
+            memory[waddr] <= wdata;
+        end
+    end
 
+    always_comb begin : read
+        rdata = memory[raddr];
+    end
 endmodule
