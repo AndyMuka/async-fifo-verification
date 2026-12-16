@@ -12,14 +12,14 @@ A parameterized asynchronous FIFO written in SystemVerilog that passes data safe
 
 ## Structure
 
-| Module | Role |
-|---|---|
-| `fifo_top` | Top level that connects the blocks below |
-| `fifomem` | Dual-port memory, written on the write clock |
-| `wptr_full` | Write pointer (binary and Gray code) and full-flag logic |
-| `rptr_empty` | Read pointer (binary and Gray code) and empty-flag logic |
-| `sync_r2w` | Two-flop synchronizer: read pointer into the write clock domain |
-| `sync_w2r` | Two-flop synchronizer: write pointer into the read clock domain |
+| Module       | Role                                                            |
+| ------------ | --------------------------------------------------------------- |
+| `fifo_top`   | Top level that connects the blocks below                        |
+| `fifomem`    | Dual-port memory, written on the write clock                    |
+| `wptr_full`  | Write pointer (binary and Gray code) and full-flag logic        |
+| `rptr_empty` | Read pointer (binary and Gray code) and empty-flag logic        |
+| `sync_r2w`   | Two-flop synchronizer: read pointer into the write clock domain |
+| `sync_w2r`   | Two-flop synchronizer: write pointer into the read clock domain |
 
 ## Status
 
@@ -33,4 +33,4 @@ Clock domain crossing is one of the most common sources of real hardware bugs, a
 
 ## References
 
-The architecture is based on Clifford E. Cummings, *"Simulation and Synthesis Techniques for Asynchronous FIFO Design"* (FIFO1 design).
+The architecture is based on Clifford E. Cummings, _"Simulation and Synthesis Techniques for Asynchronous FIFO Design"_ (FIFO1 design).
